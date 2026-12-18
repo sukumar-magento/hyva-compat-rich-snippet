@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Mage2Expert. All rights reserved.
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- Hyvä prints its own BreadcrumbList JSON-LD; the base module already prints one -->
+        <referenceBlock name="breadcrumbs">
+            <arguments>
+                <argument name="skip_ld_json_schema" xsi:type="helper" helper="Mage2Expert\HyvaCompatRichSnippet\Model\ThemeSchema::skipCatalogBreadcrumbSchema"/>
+            </arguments>
+        </referenceBlock>
+        <!-- "Remove Default Microdata": Hyvä's title attribute is unquoted, so the base stripper cannot match it -->
+        <referenceBlock name="page.main.title">
+            <arguments>
+                <argument name="add_base_attribute" xsi:type="helper" helper="Mage2Expert\HyvaCompatRichSnippet\Model\ThemeSchema::productTitleAttribute"/>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>

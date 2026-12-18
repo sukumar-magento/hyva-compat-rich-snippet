@@ -1,0 +1,47 @@
+{
+    "name": "mage2expert/hyva-compat-rich-snippet",
+    "description": "Hyvä Theme compatibility module for Mage2Expert Rich Snippets (mage2expert/module-rich-snippet).",
+    "type": "magento2-module",
+    "license": [
+        "OSL-3.0"
+    ],
+    "keywords": [
+        "magento2",
+        "hyva",
+        "hyva-theme",
+        "hyva-compatibility",
+        "rich snippets",
+        "structured data",
+        "json-ld",
+        "schema.org",
+        "seo",
+        "mage2expert"
+    ],
+    "homepage": "https://magentoexpert.co.in",
+    "authors": [
+        {
+            "name": "Magento Expert",
+            "email": "sukumargorai@gmail.com",
+            "homepage": "https://magentoexpert.co.in",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "email": "sukumargorai@gmail.com",
+        "docs": "https://magentoexpert.co.in/extensions/rich-snippet.html"
+    },
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "^103.0",
+        "hyva-themes/magento2-theme-module": "^1.3",
+        "mage2expert/module-rich-snippet": "^1.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Mage2Expert\\HyvaCompatRichSnippet\\": ""
+        }
+    }
+}
